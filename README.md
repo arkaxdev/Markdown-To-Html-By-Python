@@ -124,11 +124,9 @@ Special thanks to the developers of the Python programming language and the open
 Contact
 If you have any questions, suggestions, or feedback, please feel free to contact me:
 
-Email: your.email@example.com
+instagram.com/RealxArka
 
-Twitter: @yourusername
-
-GitHub: yourusername
+GitHub: ArkaxDev
 
 ---
 
